@@ -60,3 +60,18 @@
 
 ---
 
+
+## GitHub repo + AGPL-3.0 license + session-notes gist (2026-12-13 00:17)
+
+**Status:** ✅ TESTED (pushed, verified dev...origin/dev in sync)
+**What:** Project mirrored to GitHub (private, branch dev, SSH remote), licensed AGPL-3.0-only with credits, build session notes published as a secret gist and linked from the README.
+**Why:** User: 'create a github for this project', 'push all of it', credits 'designed by hackenstacks and coded by claude with hackenstacks@protonmail.com', 'liscense is agpl3 fully forkable must include original liscense with original creator and supply any changes to source code', 'push simple-x-session.txt as a gist … and link in'.
+**How:** .gitignore first (mirrors Fossil ignore-glob + .fslckout, *.fossil, *.kdbx, *.keyx, *.env, secrets/) → git init → dev → first commit on dev; gh repo create --private --source . --push (SSH). LICENSE = official AGPL-3.0 text (GitHub licenses API); NOTICE = copyright, original repo, the three fork duties (keep license + creator, mark changes, share source — AGPL §4 §5 §13); SPDX + copyright + credit lines in the .sh/.py/.conf headers; README credit line + §14 Team + §15 License; tile page footer; help footer. Gist made from the user's /export after a full read: scratch paths → <scratchpad>, private names in a quoted scan pattern removed, KeePassXC settings readout redacted (vault posture).
+**Files:** LICENSE, NOTICE, .gitignore (new); README.md, nexus-simplex-cli.help.md, nexus-simplex-cli.sh, nexus-simplex-keyfeed.py, nexus-simplex-tmux.conf, web/index.html.
+**Backups:** Fossil b8053f89 → 9a857575 → 60e59de9 → ef2c29f5 → 916d7fc9; org-2026-12-13-* copies of every edited file.
+**Testing:** sh -n, python ast parse, tmux conf loads; pre-push scans (private names, gmail, scratch paths, key material, test vault password) clean; git: f6ac0ea, 0455555, 2bff082 pushed; gist: 0 eight-char pieces of the test key, 0 private names.
+**Open:** repo + gist are private/secret — user decides on public. No automatic Fossil→GitHub mirror script was found (nexus-fossil.sh has none; no fossil hooks) — this mirror was set up by hand.
+**Dependencies:** gh (logged in, SSH protocol).
+
+---
+
