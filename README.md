@@ -3,7 +3,7 @@
 *The SimpleX chat core for NeXuS — headless, encrypted, Tor-only, running inside the SimpleX Flatpak runtime.
 The SimpleX desktop is its window. Built 2026-12-12.*
 
-**Designed by** HackenStacks · **Coded by** Claude with HackenStacks · **Contact:** hackenstacks@protonmail.com · **License:** [AGPL-3.0](LICENSE) · [Build session notes](https://gist.github.com/hackenstacks/b5b47fa9bc7ab4fb7829428b101cccef)
+**Designed by** HackenStacks · **Coded by** Claude with HackenStacks · **Contact:** hackenstacks@protonmail.com · **License:** [AGPL-3.0](LICENSE) · [Build session notes](https://gist.github.com/hackenstacks/8188c1c52547163f4fa60e592dc67f82)
 
 > **Status:** ✅ wrapper built + tested (throwaway profile, throwaway vault) · ✅ Bifrost tile live (Bifrost
 > restarted 2026-12-12 23:14) · ✅ **sealed key pipe**: KeePassXC → SimpleX with nothing in between (tested
@@ -346,7 +346,7 @@ No path is hard-coded: everything derives from `$HOME`, `$NEXUS_HOME` (default `
 
 ## 13. Sources
 
-- **Build session notes (2026-12-13)** — sealed key pipe, GitHub, AGPL-3.0 — https://gist.github.com/hackenstacks/b5b47fa9bc7ab4fb7829428b101cccef
+- **Build session notes (2026-12-13)** — sealed key pipe, GitHub, AGPL-3.0 — https://gist.github.com/hackenstacks/8188c1c52547163f4fa60e592dc67f82
 - SimpleX CLI docs — https://github.com/simplex-chat/simplex-chat/blob/stable/docs/CLI.md
 - Release v7.1.7 — https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.7
 - CI build (GHC 9.6.3) — https://github.com/simplex-chat/simplex-chat/blob/stable/.github/workflows/build.yml
