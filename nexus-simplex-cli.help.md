@@ -66,4 +66,4 @@ Bifrost never sees the key. Launcher output: `~/NeXuS/logs/apps/simplex.log`.
 flatpak + `chat.simplex.simplex`, tmux (≥ 3.3), keepassxc-cli, Tor (SOCKS :9050), python3 (the key pipe; + OpenCV for `pair`), curl + jq (`update`), nc, footclient/foot (or qterminal) for `launch`, secret-tool (only for `secret-service`).
 
 ---
-*Designed by HackenStacks · coded by Claude with HackenStacks · hackenstacks@protonmail.com*
+*Designed by HackenStacks · coded by Claude with HackenStacks · hackenstacks@protonmail.com · License: AGPL-3.0 (LICENSE, NOTICE)*

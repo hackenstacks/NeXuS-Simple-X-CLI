@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """nexus-simplex-keyfeed.py — the sealed pipe: KeePassXC → SimpleX core, nothing in between.
 Designed by HackenStacks · coded by Claude with HackenStacks · hackenstacks@protonmail.com
+Copyright (C) 2026 HackenStacks · SPDX-License-Identifier: AGPL-3.0-only (see LICENSE and NOTICE)
 
 Run by nexus-simplex-cli.sh, not by hand. The database key is fetched by SX_KEY_CMD into a pipe only
 this process holds, then typed straight into the CLI's own private terminal (a pty only this process and

@@ -2,6 +2,7 @@
 # nexus-simplex-cli.sh — NeXuS Simple-X-CLI: the SimpleX chat core, headless, inside the SimpleX Flatpak runtime
 # NeXuS: Sane • Simple • Secure • Stealthy • Beautiful
 # Designed by HackenStacks · coded by Claude with HackenStacks · hackenstacks@protonmail.com
+# Copyright (C) 2026 HackenStacks · SPDX-License-Identifier: AGPL-3.0-only (see LICENSE and NOTICE)
 #
 # Why the Flatpak runtime: the official SimpleX CLI is a glibc build and Alpine is musl. The SimpleX desktop
 # Flatpak ships glibc, so the CLI runs unchanged inside its sandbox — no container, no build from source.

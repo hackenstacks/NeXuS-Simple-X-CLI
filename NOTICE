@@ -1,0 +1,24 @@
+NeXuS Simple-X-CLI
+Copyright (C) 2026 HackenStacks <hackenstacks@protonmail.com>
+
+Designed by HackenStacks · coded by Claude (Anthropic) with HackenStacks
+Original repository: https://github.com/hackenstacks/NeXuS-Simple-X-CLI
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License, version 3, as published by the Free Software Foundation
+(SPDX: AGPL-3.0-only). The full text is in LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License for more details.
+
+Fork it freely. What every fork and copy must do (AGPL-3.0 §4, §5, §13):
+  1. Keep this NOTICE, the LICENSE file and the copyright lines in every file — the original
+     creator stays named.
+  2. Mark your changes: modified files carry a prominent notice saying you changed them, and when.
+  3. Share the source: anyone you give the program to — or who uses a modified version over a
+     network (for example through a web tile) — must be able to get the complete source code of
+     that version, under this same license.
+
+SimpleX Chat is a separate project by SimpleX Chat Ltd (AGPL-3.0); this wrapper does not include
+or modify its code — it downloads the official release and checks its checksums.

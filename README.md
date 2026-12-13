@@ -3,7 +3,7 @@
 *The SimpleX chat core for NeXuS — headless, encrypted, Tor-only, running inside the SimpleX Flatpak runtime.
 The SimpleX desktop is its window. Built 2026-12-12.*
 
-**Designed by** HackenStacks · **Coded by** Claude with HackenStacks · **Contact:** hackenstacks@protonmail.com
+**Designed by** HackenStacks · **Coded by** Claude with HackenStacks · **Contact:** hackenstacks@protonmail.com · **License:** [AGPL-3.0](LICENSE)
 
 > **Status:** ✅ wrapper built + tested (throwaway profile, throwaway vault) · ✅ Bifrost tile live (Bifrost
 > restarted 2026-12-12 23:14) · ✅ **sealed key pipe**: KeePassXC → SimpleX with nothing in between (tested
@@ -27,6 +27,7 @@ The SimpleX desktop is its window. Built 2026-12-12.*
 12. [Next steps](#12-next-steps)
 13. [Sources](#13-sources)
 14. [Team](#14-team)
+15. [License](#15-license)
 
 ---
 
@@ -359,3 +360,15 @@ No path is hard-coded: everything derives from `$HOME`, `$NEXUS_HOME` (default `
 **Contact:** hackenstacks@protonmail.com
 
 *Together Everyone Achieves More — Sane • Simple • Secure • Stealthy • Beautiful*
+
+---
+
+## 15. License
+
+Copyright (C) 2026 HackenStacks — **GNU AGPL v3** (`AGPL-3.0-only`). Full text: [LICENSE](LICENSE); summary for forks: [NOTICE](NOTICE).
+
+**Fully forkable.** Every fork or copy must:
+
+1. **Keep the original license and the original creator** — the LICENSE, NOTICE and copyright lines stay.
+2. **Mark its changes** — modified files say what was changed, and when.
+3. **Supply the source of its changes** — anyone who receives the program, or uses a modified version over a network, can get the complete source of that version under the same license.
