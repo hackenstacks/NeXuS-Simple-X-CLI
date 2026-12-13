@@ -75,3 +75,14 @@
 
 ---
 
+
+## Went public — repo + build-notes gist (2026-12-13 00:20)
+
+**Status:** ✅ TESTED
+**What:** Repo made public (user: 'ours should be public'); build notes republished as a public gist (GitHub can't flip a secret gist) and the README relinked.
+**How:** Pre-flip scan of every pushed file, the full history, both gists as served by GitHub, and the descriptions: 0 token formats (GitHub, sk-, sk_/pk_, AWS, Google, Slack, JWT, Bearer, private keys, key=value secrets, nsec, SimpleX links), 0 of 41 real secret values (nexus.env + gh token, compared in memory, nothing printed), 0 private names, 0 @gmail. Two long strings flagged = screenshot file paths. GitHub detects the license as AGPL-3.0.
+**Files:** README.md (gist link).
+**Open:** the earlier secret gist still exists (same trimmed content) — delete only if the user says so.
+
+---
+
