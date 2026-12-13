@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimpleX · Bifrost</title>
+<!-- NeXuS Simple-X-CLI — landing page for the Bifrost tile (served static from the project's web/ folder).
+     Self-contained: no external assets. The only action is Bifrost's own same-origin "ensure" API. -->
+<style>
+:root{--bg:#05070d;--panel:#0b1120;--line:#1b2a44;--fg:#cfe3ff;--dim:#6b84a8;--cy:#00e5ff;--mg:#ff2bd6;--ok:#3dff9a;--warn:#ffd166}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);
+  font-family:"ComicShannsMono Nerd Font","JetBrains Mono",ui-monospace,monospace;line-height:1.5}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;gap:16px;align-items:center;margin-bottom:8px}
+.ic{font-size:44px;filter:drop-shadow(0 0 10px var(--cy))}
+h1{margin:0;font-size:26px;color:var(--cy);text-shadow:0 0 12px rgba(0,229,255,.45)}
+.sub{color:var(--dim);font-size:13px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+h2{margin:0 0 8px;font-size:16px;color:var(--mg)}
+ol,ul{margin:6px 0 0 20px;padding:0}
+li{margin:4px 0}
+code{background:#0f1830;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--ok)}
+pre{background:#0f1830;border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:auto;color:var(--ok);margin:8px 0 0}
+a{color:var(--cy)}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.dim{color:var(--dim)}
+button{background:transparent;color:var(--cy);border:1px solid var(--cy);border-radius:8px;padding:8px 14px;
+  font:inherit;cursor:pointer}
+button:hover{background:rgba(0,229,255,.08)}
+#msg{margin-left:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td{border-top:1px solid var(--line);padding:6px 8px;vertical-align:top}
+td:first-child{white-space:nowrap;color:var(--ok)}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="ic">💬</div>
+    <div><h1>SimpleX</h1>
+      <div class="sub">NXS · Bifrost · NeXuS Simple-X-CLI — private, ID-free messaging over Tor</div></div>
+  </div>
+
+  <section>
+    <h2>What just happened</h2>
+    <ol>
+      <li>The tile ran <code>nexus-simplex-cli.sh launch</code> on this computer.</li>
+      <li><b>If the core was stopped:</b> a terminal window titled <b>“SimpleX core — unlock”</b> opened.
+          <span class="warn">Type your KeePassXC master password there.</span>
+          The core unlocks its encrypted database and connects through Tor.</li>
+      <li><b>First time ever:</b> the window is titled <b>“first-time setup”</b> and asks for the name your
+          contacts will see — then it creates and unlocks the core.</li>
+      <li>The <b>SimpleX desktop</b> opened (or was already open). It is the <i>window</i> onto your cores:
+          your phone and this computer's core.</li>
+    </ol>
+    <p class="dim">Bifrost never sees the key: it only starts the launcher. The key goes from KeePassXC straight into the core.</p>
+    <p><button id="again">Open again</button><span id="msg" class="dim"></span></p>
+  </section>
+
+  <section>
+    <h2>Link the desktop to the core</h2>
+    <p class="dim">Only needed the first time (or after you removed the link).</p>
+    <ol>
+      <li>Desktop → <b>Settings → Link a mobile</b> → press <b>Print Screen</b> right away (the link lives about a minute).</li>
+      <li>In a terminal: <code>nexus-simplex-cli.sh pair</code> — it prints a <b>session code</b>.</li>
+      <li>Same code on the desktop? → <code>nexus-simplex-cli.sh verify</code>.
+          Different? → <code>nexus-simplex-cli.sh send '/stop remote ctrl'</code>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Commands</h2>
+    <pre>alias sx=~/NeXuS/projects/NeXuS-Simple-X-CLI/nexus-simplex-cli.sh</pre>
+    <table>
+      <tr><td>sx status</td><td>versions, database (encrypted?), Tor, core running?, last link</td></tr>
+      <tr><td>sx start · sx stop</td><td>unlock + start the core · stop it cleanly</td></tr>
+      <tr><td>sx attach</td><td>the core's own chat screen (leave: Ctrl-a, then d)</td></tr>
+      <tr><td>sx send "/cmd"</td><td>one SimpleX command, e.g. <code>/users</code>, <code>/address</code></td></tr>
+      <tr><td>sx pair · sx verify</td><td>link the desktop (see above)</td></tr>
+      <tr><td>sx update</td><td>install the official CLI release (SHA-256 checked twice)</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Good to know</h2>
+    <ul>
+      <li>The tile's light is always green: SimpleX has no web port for Bifrost to check, so every click simply runs the launcher (it's safe to click twice).</li>
+      <li>Tor must be running: <code>doas rc-service tor start</code>. The core refuses to start without it.</li>
+      <li>In the desktop, turn on <b>Settings → Network &amp; servers → Use SOCKS proxy</b> (<code>127.0.0.1:9050</code>) so the desktop's own connections use Tor too.</li>
+    </ul>
+    <p>📘 Full guide: <a class="fossil" href="/fossil/nexus-simplex-cli/doc/tip/README.md">README</a> ·
+       <a class="fossil" href="/fossil/nexus-simplex-cli/doc/tip/nexus-simplex-cli.help.md">command help</a> ·
+       <a class="fossil" href="/fossil/nexus-simplex-cli/timeline">history</a></p>
+  </section>
+  <p style="opacity:.7;font-size:.85em;text-align:center">Designed by HackenStacks · coded by Claude with HackenStacks · hackenstacks@protonmail.com</p>
+</main>
+<script>
+document.getElementById('again').addEventListener('click', function () {
+  var m = document.getElementById('msg');
+  m.textContent = ' launching…';
+  fetch('/api/nexus/app/SIMPLEX/ensure', {method: 'POST', headers: {'Content-Type': 'application/json'},
+                                         body: '{}', credentials: 'same-origin'})
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      m.textContent = j.state === 'booting' ? ' just launched — give it a few seconds'
+                    : (j.up || j.state === 'launched') ? ' done — look for the windows' : ' ' + (j.detail || j.state);
+    })
+    .catch(function () { m.textContent = ' Bifrost did not answer'; });
+});
+// Doc links live in the Fossil Forge, which may be stopped: ask Bifrost to start it, then follow the link.
+document.querySelectorAll('a.fossil').forEach(function (a) {
+  a.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    a.textContent += ' (starting Fossil…)';
+    fetch('/api/nexus/app/FOSSIL/ensure', {method: 'POST', headers: {'Content-Type': 'application/json'},
+                                          body: '{}', credentials: 'same-origin'})
+      .catch(function () {})
+      .then(function () { location.href = a.getAttribute('href'); });
+  });
+});
+</script>
+</body>
+</html>

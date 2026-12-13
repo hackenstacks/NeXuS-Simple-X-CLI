@@ -1,0 +1,29 @@
+# NeXuS Simple-X-CLI — never commit these
+# Fossil
+.fslckout
+_FOSSIL_
+*.fossil
+# backups (org copies live locally + in Fossil history)
+org-*
+*/org-*
+*.bak
+*.bak-*
+*~
+*.swp
+# Python
+__pycache__/
+# SimpleX data, keys, binaries
+*.db
+*.db-*
+*.key
+*.kdbx
+*.keyx
+simplex-chat
+simplex-chat-*
+# secrets / env
+.env
+*.env
+secrets/
+# media + recordings
+*.png
+*.cast

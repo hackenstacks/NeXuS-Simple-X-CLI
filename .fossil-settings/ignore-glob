@@ -1,0 +1,15 @@
+org-*
+*/org-*
+*.bak
+*.bak-*
+*~
+*.swp
+__pycache__/*
+*/__pycache__/*
+*.db
+*.db-*
+*.key
+*.png
+*.cast
+simplex-chat
+simplex-chat-*
